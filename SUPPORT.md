@@ -29,7 +29,8 @@
 W zakładce **Ustawienia** możesz:
 
 - **Język**: System / Polski / English,
-- **Motyw**: System / Jasny / Ciemny.
+- **Motyw**: System / Jasny / Ciemny,
+- **Wibracje (haptyka)**: Wył. / Wł.
 
 ## Konto
 
@@ -63,11 +64,11 @@ Dotknij **ikony konta** w prawym górnym rogu Ustawień:
 
 ## Prywatność
 
-Aplikacja przetwarza wyłącznie dane niezbędne do działania: adres e-mail i identyfikator z logowania oraz treści Twoich list. Nie zawiera reklam, analityki ani śledzenia. Szczegóły: [Polityka Prywatności](./PrivacyPolicy.md).
+Aplikacja przetwarza wyłącznie dane niezbędne do działania: adres e-mail i identyfikator z logowania, treści Twoich list oraz — przy awarii — raporty błędów (Sentry). Nie zawiera reklam, analityki produktowej ani śledzenia. Szczegóły: [Polityka Prywatności](./PrivacyPolicy.md).
 
 ## Kontakt
 
-Problemy lub pytania: **[ADRES-EMAIL]**
+Problemy lub pytania: **bbdevpl@gmail.com**
 
 Napisz, jakiego urządzenia i wersji systemu używasz, opisz problem i — jeśli możesz — dołącz zrzut ekranu.
 
@@ -109,7 +110,8 @@ Napisz, jakiego urządzenia i wersji systemu używasz, opisz problem i — jeśl
 In the **Settings** tab you can change:
 
 - **Language**: System / Polski / English,
-- **Theme**: System / Light / Dark.
+- **Theme**: System / Light / Dark,
+- **Haptics**: Off / On.
 
 ## Account
 
@@ -143,11 +145,11 @@ Tap the **account icon** in the top-right corner of Settings:
 
 ## Privacy
 
-The app processes only the data necessary to work: your sign-in email and identifier, and the contents of your lists. It contains no ads, analytics, or tracking. Details: [Privacy Policy](./PrivacyPolicy.md).
+The app processes only the data necessary to work: your sign-in email and identifier, the contents of your lists, and — on failure — crash/error reports (Sentry). It contains no ads, product analytics, or tracking. Details: [Privacy Policy](./PrivacyPolicy.md).
 
 ## Contact
 
-Issues or questions: **[ADRES-EMAIL]**
+Issues or questions: **bbdevpl@gmail.com**
 
 Include your device model and OS version, a description of the issue, and a screenshot if possible.
 

@@ -19,7 +19,7 @@ Konto oraz dane zostaną usunięte **natychmiast**.
 
 Wyślij wiadomość **z adresu e-mail powiązanego z kontem** na adres:
 
-**[bbdevpl@gmail.com]**
+**bbdevpl@gmail.com**
 
 z tematem: **„Usunięcie konta — Prosta Lista"**.
 
@@ -66,7 +66,7 @@ Your account and data will be deleted **immediately**.
 
 Send a message **from the email address associated with your account** to:
 
-**[bbdevpl@gmail.com]**
+**bbdevpl@gmail.com**
 
 with the subject: **"Account deletion — Prosta Lista"**.
 
