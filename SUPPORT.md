@@ -10,7 +10,7 @@
 
 1. Uruchom aplikację.
 2. Zaloguj się przez **Apple** lub **Google** — konto jest wymagane, aby Twoje listy były bezpiecznie zapisane i dostępne po zmianie urządzenia.
-3. Po zalogowaniu trafisz do widoku **Listy**.
+3. Domyślnie otworzy się widok **Listy**. W ustawieniach możesz wybrać konkretną listę jako ekran startowy.
 
 ## Listy
 
@@ -20,28 +20,47 @@
 
 ## Elementy listy
 
-- **Dodawanie**: otwórz listę i użyj pola dodawania — wpisz treść i zatwierdź.
-- **Odhaczanie**: dotknij pola wyboru przy elemencie; odhaczony element zostaje przekreślony.
-- **Odznaczenie**: dotknij ponownie, aby przywrócić element jako aktywny.
+- **Dodawanie** — dotknij **+** u góry lub wolnego miejsca pod wpisami. Wpisz nazwę, opcjonalnie dodaj opis i zatwierdź.
+- **Odhaczanie** — dotknij pola wyboru, aby przenieść element na dół. Dotknij ponownie, żeby wrócił do aktywnych.
+- **Edycja i usuwanie** — przesuń aktywny wpis w lewo, aby go edytować, lub w prawo, aby go usunąć. Przez kilka sekund możesz cofnąć usunięcie wpisów. Usunięcia całej listy nie można tak cofnąć.
+- **Kolejność** — przytrzymaj aktywny wpis i przeciągnij go. Tak samo zmienisz kolejność list.
+
+## Udostępnianie listy
+
+W menu listy wybierz **Udostępnij**. Opcja **Jako tekst** wysyła kopię bez późniejszych zmian. Aby wspólnie dodawać, edytować i odhaczać wpisy, wybierz **Współdziel**.
+
+1. Jako właściciel wybierz **Utwórz kod QR**. Pokaż kod tylko osobie, którą zapraszasz. Możesz udostępnić listę maksymalnie 9 osobom.
+2. Jeśli masz zaproszenie, otwórz menu na ekranie list, wybierz **Zeskanuj kod zaproszenia**, zezwól na dostęp do aparatu i zeskanuj kod. Wybierz **Dołącz do listy**.
+
+Właściciel może usuwać uczestników i unieważniać zaproszenia. Opcja **Cofnij udostępnianie** odbiera dostęp wszystkim uczestnikom i unieważnia zaproszenia. Uczestnik może sam opuścić listę.
 
 ## Ustawienia
 
-W zakładce **Ustawienia** możesz:
+W zakładce **Ustawienia** znajdziesz następujące opcje.
 
 - **Język**: System / Polski / English,
 - **Motyw**: System / Jasny / Ciemny,
-- **Wibracje (haptyka)**: Wył. / Wł.
+- **Wibracje (haptyka)** — wyłączone lub włączone,
+- **Styl** — Retro lub Nowoczesny,
+- **Ekran startowy** — widok wszystkich list lub wybrana lista,
+- **Rozmiar tekstu** — wybierz **Duży**, aby powiększyć tekst.
+
+Styl, ekran startowy i rozmiar tekstu ustawiasz osobno na każdym urządzeniu.
 
 ## Konto
 
 Dotknij **ikony konta** w prawym górnym rogu Ustawień:
 
 - **Wyloguj** — kończy sesję na tym urządzeniu; Twoje listy pozostają zapisane na koncie.
-- **Usuń konto** — trwale usuwa konto i wszystkie dane. Szczegóły: [Usuwanie konta](./DELETE_ACCOUNT.md).
+- **Usuń konto** — usuwa konto i Twoje własne listy. Wpisy na cudzych listach mogą pozostać. [Szczegóły usuwania konta](./DELETE_ACCOUNT.md).
 
 ---
 
 ## Rozwiązywanie problemów
+
+**Nie mogę zeskanować kodu lub dołączyć do listy**
+
+Sprawdź w ustawieniach telefonu, czy aplikacja ma dostęp do aparatu. Kod jest jednorazowy i wygasa po 7 dniach. Jeśli został użyty, wygasł lub został unieważniony, poproś właściciela o nowy. Sprawdź też, czy lista ma wolne miejsce.
 
 **Nie mogę się zalogować (Google/Apple)**
 - Sprawdź połączenie z internetem.
@@ -49,7 +68,7 @@ Dotknij **ikony konta** w prawym górnym rogu Ustawień:
 - Zamknij aplikację całkowicie i spróbuj ponownie.
 
 **Listy nie synchronizują się między urządzeniami**
-- Upewnij się, że na obu urządzeniach logujesz się **tą samą metodą i na to samo konto** (uwaga: konto Google i konto Apple z tym samym adresem e-mail to dwa różne konta).
+- Sprawdź, czy na obu urządzeniach korzystasz z tego samego konta Prostej Listy.
 - Sprawdź połączenie z internetem na obu urządzeniach.
 
 **Po aktualizacji z Vox App widzę inną aplikację**
@@ -58,13 +77,13 @@ Dotknij **ikony konta** w prawym górnym rogu Ustawień:
 **Aplikacja zawiesza się lub nie uruchamia**
 - Zamknij aplikację całkowicie i uruchom ponownie.
 - Uruchom ponownie urządzenie.
-- Sprawdź dostępność aktualizacji w sklepie.
+- Jeśli aplikacja zaproponuje aktualizację, otwórz sklep i zainstaluj najnowszą wersję.
 
 ---
 
 ## Prywatność
 
-Aplikacja przetwarza wyłącznie dane niezbędne do działania: adres e-mail i identyfikator z logowania, treści Twoich list oraz — przy awarii — raporty błędów (Sentry). Nie zawiera reklam, analityki produktowej ani śledzenia. Szczegóły: [Polityka Prywatności](./PrivacyPolicy.md).
+Informacje o danych konta, listach, zaproszeniach, skanowaniu kodów i raportach błędów znajdziesz w [Polityce prywatności](./PrivacyPolicy.md).
 
 ## Kontakt
 
@@ -74,9 +93,8 @@ Napisz, jakiego urządzenia i wersji systemu używasz, opisz problem i — jeśl
 
 ---
 
-*Ostatnia aktualizacja: sierpień 2026*
+*Ostatnia aktualizacja: 12 grudnia 2026*
 
----
 ---
 
 # Prosta Lista — Support & User Guide
@@ -91,7 +109,7 @@ Napisz, jakiego urządzenia i wersji systemu używasz, opisz problem i — jeśl
 
 1. Launch the app.
 2. Sign in with **Apple** or **Google** — an account is required so your lists are safely stored and available when you switch devices.
-3. After signing in you'll land on the **Lists** view.
+3. The **Lists** view opens by default. You can set a specific list as your start screen in Settings.
 
 ## Lists
 
@@ -101,9 +119,19 @@ Napisz, jakiego urządzenia i wersji systemu używasz, opisz problem i — jeśl
 
 ## List Items
 
-- **Adding**: open a list and use the input field — type the content and confirm.
-- **Checking off**: tap the checkbox next to an item; a checked item gets struck through.
-- **Unchecking**: tap again to make the item active again.
+- **Add** — tap **+** at the top or the empty space below the items. Enter a name, add an optional description and confirm.
+- **Check off** — tap the checkbox to move an item to the bottom. Tap again to return it to the active items.
+- **Edit or delete** — swipe left on an active item to edit it or right to delete it. You have a few seconds to undo item deletions. This does not apply to deleting an entire list.
+- **Reorder** — press and hold an active item, then drag it. You can also reorder lists this way.
+
+## Sharing a List
+
+Choose **Share** in the list menu. **As text** sends a copy without future updates. Choose **Share access** to add, edit and check off items together.
+
+1. As the owner, select **Create invite QR**. Show the code only to the intended recipient. You can share a list with up to 9 people.
+2. If you have an invitation, open the lists menu, choose **Scan invite QR code**, allow camera access and scan the code. Tap **Join list**.
+
+The owner can remove members and revoke invitations. **Stop sharing** removes all members and revokes all invitations. Members can leave at any time.
 
 ## Settings
 
@@ -111,18 +139,27 @@ In the **Settings** tab you can change:
 
 - **Language**: System / Polski / English,
 - **Theme**: System / Light / Dark,
-- **Haptics**: Off / On.
+- **Haptics** — off or on,
+- **Style** — Retro or Modern,
+- **Start screen** — all lists or a specific list,
+- **Text size** — choose **Large** to enlarge the text.
+
+Style, start screen and text size are set separately on each device.
 
 ## Account
 
 Tap the **account icon** in the top-right corner of Settings:
 
 - **Sign out** — ends the session on this device; your lists remain saved on your account.
-- **Delete account** — permanently deletes the account and all data. Details: [Account deletion](./DELETE_ACCOUNT.md).
+- **Delete account** — removes your account and the lists you own. Items on other people’s lists may remain. [Account deletion details](./DELETE_ACCOUNT.md).
 
 ---
 
 ## Troubleshooting
+
+**I can’t scan the code or join a list**
+
+Check camera access in your phone settings. Each code works once and expires after 7 days. If it was used, expired or revoked, ask the owner for a new one. Check whether the list is full.
 
 **I can't sign in (Google/Apple)**
 - Check your internet connection.
@@ -130,7 +167,7 @@ Tap the **account icon** in the top-right corner of Settings:
 - Fully close the app and try again.
 
 **Lists don't sync between devices**
-- Make sure you sign in on both devices **with the same method and the same account** (note: a Google account and an Apple account with the same email address are two different accounts).
+- Check that you use the same Prosta Lista account on both devices.
 - Check the internet connection on both devices.
 
 **After updating from Vox App I see a different app**
@@ -139,13 +176,13 @@ Tap the **account icon** in the top-right corner of Settings:
 **The app crashes or won't start**
 - Fully close and reopen the app.
 - Restart your device.
-- Check the store for updates.
+- If the app prompts you to update, open the store and install the latest version.
 
 ---
 
 ## Privacy
 
-The app processes only the data necessary to work: your sign-in email and identifier, the contents of your lists, and — on failure — crash/error reports (Sentry). It contains no ads, product analytics, or tracking. Details: [Privacy Policy](./PrivacyPolicy.md).
+See our [Privacy Policy](./PrivacyPolicy.md) for details about account data, lists, invitations, QR scanning and error reports.
 
 ## Contact
 
@@ -155,4 +192,4 @@ Include your device model and OS version, a description of the issue, and a scre
 
 ---
 
-*Last updated: August 2026*
+*Last updated: 12 December 2026*

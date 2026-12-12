@@ -2,7 +2,7 @@
 
 Aplikacja: **Prosta Lista** · Deweloper: **Tomasz Bilka (bbdev.pl)**
 
-Ta strona opisuje, jak usunąć konto w aplikacji Prosta Lista wraz ze wszystkimi powiązanymi danymi.
+**Ostatnia aktualizacja: 12 grudnia 2026**
 
 ---
 
@@ -13,7 +13,7 @@ Ta strona opisuje, jak usunąć konto w aplikacji Prosta Lista wraz ze wszystkim
 3. Dotknij **ikony konta** w prawym górnym rogu.
 4. Wybierz **„Usuń konto"** i potwierdź.
 
-Konto oraz dane zostaną usunięte **natychmiast**.
+**Tej operacji nie można cofnąć.** Jeśli pojawi się błąd, skontaktuj się z nami pod adresem podanym poniżej.
 
 ## Nie masz dostępu do aplikacji?
 
@@ -29,13 +29,11 @@ Usuniemy konto w ciągu **14 dni** i potwierdzimy to wiadomością zwrotną.
 
 ## Co zostanie usunięte
 
-Usunięcie konta jest **nieodwracalne** i obejmuje:
+Usuwamy Twoje konto w aplikacji Prosta Lista. Twoje konto Google lub Apple pozostaje aktywne.
 
-- konto (logowanie Google/Apple),
-- wszystkie listy i ich elementy,
-- powiązane dane synchronizacji.
+Usunięcie konta obejmuje również listy, których jesteś właścicielem, wraz ze wszystkimi elementami. Pozostali uczestnicy tracą do nich dostęp. Usuwamy też Twoje członkostwo w cudzych listach. Dodane przez Ciebie wpisy na tych listach mogą pozostać widoczne dla ich uczestników.
 
-Nie przechowujemy kopii danych po usunięciu konta, z wyjątkiem danych, których zachowania wymagają przepisy prawa.
+Jeśli chcesz tylko przestać korzystać z cudzej listy, wybierz opcję opuszczenia listy. Zachowasz konto i pozostałe listy.
 
 ---
 
@@ -43,13 +41,11 @@ Więcej informacji: [Polityka Prywatności](./PrivacyPolicy.md)
 
 ---
 
----
-
 # Account Deletion — Prosta Lista
 
 App: **Prosta Lista** · Developer: **Tomasz Bilka (bbdev.pl)**
 
-This page describes how to delete your Prosta Lista account together with all associated data.
+**Last updated: 12 December 2026**
 
 ---
 
@@ -60,7 +56,7 @@ This page describes how to delete your Prosta Lista account together with all as
 3. Tap the **account icon** in the top-right corner.
 4. Select **"Delete account"** and confirm.
 
-Your account and data will be deleted **immediately**.
+**This action is irreversible.** If you see an error, contact us at the address below.
 
 ## No Access to the App?
 
@@ -76,13 +72,11 @@ We will delete the account within **14 days** and confirm by reply.
 
 ## What Will Be Deleted
 
-Account deletion is **irreversible** and includes:
+We delete your Prosta Lista account. Your Google or Apple account stays active.
 
-- the account (Google/Apple sign-in),
-- all lists and their items,
-- associated synchronization data.
+When you delete your account, we delete the lists you own and all their items. Other members lose access to those lists. We also remove your membership from lists owned by others. Items you added to those lists may remain visible to their members.
 
-We do not retain copies of your data after account deletion, except where retention is required by law.
+If you only want to stop using someone else’s list, choose the option to leave that list. You will keep your account and other lists.
 
 ---
 
