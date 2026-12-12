@@ -89,7 +89,7 @@ Informacje o danych konta, listach, zaproszeniach, skanowaniu kodów i raportach
 
 Problemy lub pytania: **bbdevpl@gmail.com**
 
-Napisz, jakiego urządzenia i wersji systemu używasz, opisz problem i — jeśli możesz — dołącz zrzut ekranu.
+Napisz, jakiego urządzenia i wersji systemu używasz, opisz problem i jeśli możesz, dołącz zrzut ekranu. Ukryj na nim dane osobowe, prywatne wpisy i kody QR zaproszeń.
 
 ---
 
@@ -188,7 +188,7 @@ See our [Privacy Policy](./PrivacyPolicy.md) for details about account data, lis
 
 Issues or questions: **bbdevpl@gmail.com**
 
-Include your device model and OS version, a description of the issue, and a screenshot if possible.
+Include your device model and OS version, a description of the issue, and a screenshot if possible. Hide personal details, private list items and invitation QR codes in the screenshot.
 
 ---
 
