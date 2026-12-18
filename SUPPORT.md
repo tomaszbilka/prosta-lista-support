@@ -34,6 +34,10 @@ W menu listy wybierz **Udostępnij**. Opcja **Jako tekst** wysyła kopię bez p�
 
 Właściciel może usuwać uczestników i unieważniać zaproszenia. Opcja **Cofnij udostępnianie** odbiera dostęp wszystkim uczestnikom i unieważnia zaproszenia. Uczestnik może sam opuścić listę.
 
+## Zgłaszanie naruszeń
+
+Na współdzielonych listach zabronione są m.in. nękanie, groźby, spam i naruszanie cudzej prywatności. Aby zgłosić treść lub zachowanie uczestnika, napisz na [bbdevpl@gmail.com](mailto:bbdevpl@gmail.com) z tematem „Zgłoszenie naruszenia”. Krótko opisz, co się stało, kiedy i którego wpisu lub uczestnika dotyczy zgłoszenie. Nie przesyłaj kodów zaproszeń, całej listy ani zbędnych danych osobowych.
+
 ## Ustawienia
 
 W zakładce **Ustawienia** znajdziesz następujące opcje.
@@ -93,7 +97,7 @@ Napisz, jakiego urządzenia i wersji systemu używasz, opisz problem i jeśli mo
 
 ---
 
-*Ostatnia aktualizacja: 12 grudnia 2026*
+*Ostatnia aktualizacja: 18 grudnia 2026*
 
 ---
 
@@ -132,6 +136,10 @@ Choose **Share** in the list menu. **As text** sends a copy without future updat
 2. If you have an invitation, open the lists menu, choose **Scan invite QR code**, allow camera access and scan the code. Tap **Join list**.
 
 The owner can remove members and revoke invitations. **Stop sharing** removes all members and revokes all invitations. Members can leave at any time.
+
+## Reporting abuse
+
+Harassment, threats, spam and violations of other people’s privacy are prohibited on shared lists. To report content or a member’s behavior, email [bbdevpl@gmail.com](mailto:bbdevpl@gmail.com) with the subject “Abuse report”. Briefly describe what happened, when it happened and which item or member was involved. Please leave out invitation codes, full lists and unnecessary personal information.
 
 ## Settings
 
@@ -192,4 +200,4 @@ Include your device model and OS version, a description of the issue, and a scre
 
 ---
 
-*Last updated: 12 December 2026*
+*Last updated: 18 December 2026*
