@@ -1,6 +1,6 @@
 # Polityka Prywatności — Prosta Lista
 
-**Ostatnia aktualizacja: 12 grudnia 2026**
+**Ostatnia aktualizacja: 18 grudnia 2026**
 
 Niniejsza Polityka Prywatności opisuje, w jaki sposób aplikacja mobilna **Prosta Lista** („aplikacja", „my") przetwarza dane osobowe użytkowników.
 
@@ -24,10 +24,11 @@ Do korzystania z aplikacji potrzebujesz konta. Podanie danych wymaganych do logo
 | Adres e-mail                                                  | logowanie Google lub Apple       | identyfikacja konta, kontakt w sprawach konta                     |
 | Imię i nazwisko lub nazwa wyświetlana (jeśli dostępne) | Google lub Apple | obsługa profilu użytkownika |
 | Identyfikator użytkownika                                     | dostawca logowania / system kont | powiązanie Twoich danych z Twoim kontem                           |
-| Nazwy list, elementy, opisy i stan odhaczenia | Ty i osoby współdzielące listę | wyświetlanie i synchronizacja list |
+| Nazwy i kolory list, wpisy, opisy, stan wykonania oraz kolejność list i wpisów | Ty i osoby współdzielące listę | wyświetlanie i synchronizacja list |
 | Identyfikatory uczestników i autorów wpisów, dane zaproszeń (skrót tokenu, daty ważności i użycia) | system współdzielenia | zarządzanie dostępem i oznaczanie autorstwa |
 | Podstawowe znaczniki techniczne (daty utworzenia/modyfikacji) | generowane automatycznie         | synchronizacja i porządkowanie danych                             |
 | Dane diagnostyczne (błędy, ostrzeżenia, ślady stosu, wersja aplikacji oraz informacje techniczne o urządzeniu i systemie) | automatycznie przy problemach technicznych, także bez awarii | diagnozowanie i usuwanie błędów (Sentry) |
+| Adres e-mail, treść wiadomości i ewentualne załączniki | korespondencja z Tobą | pomoc techniczna, obsługa zgłoszeń naruszeń i wniosków dotyczących konta |
 
 **Uwaga dotycząca logowania Apple:** jeśli przy logowaniu wybierzesz opcję „Ukryj mój adres e-mail", zamiast Twojego adresu e-mail otrzymamy adres przekierowujący wygenerowany przez Apple.
 
@@ -35,7 +36,11 @@ Do korzystania z aplikacji potrzebujesz konta. Podanie danych wymaganych do logo
 
 Dostęp do aparatu jest opcjonalny. Możesz go cofnąć w ustawieniach urządzenia i nadal korzystać z pozostałych funkcji aplikacji. Gdy wybierzesz skanowanie zaproszenia, aplikacja poprosi o dostęp do aparatu. Kod QR jest odczytywany na urządzeniu. Aplikacja nie zapisuje ani nie przesyła zdjęć ani nagrań ze skanera. Do serwera trafia kod zaproszenia w celu sprawdzenia dostępu.
 
-Wybór ekranu startowego, stylu i rozmiaru tekstu zapisujemy lokalnie na urządzeniu.
+Na urządzeniu zapisujemy ustawienia języka, motywu, stylu, rozmiaru tekstu, haptyki i ekranu startowego oraz wybór opcji „Nie wygaszaj ekranu” dla poszczególnych list. Aplikacja zapamiętuje też czas sprawdzenia aktualizacji oraz wersję i czas odrzucenia powiadomienia o aktualizacji.
+
+### Kontakt i zgłaszanie naruszeń
+
+Jeśli piszesz do nas na **bbdevpl@gmail.com**, otrzymujemy dane zawarte w wiadomości, w tym w załącznikach. Podaj tylko informacje potrzebne do wyjaśnienia sprawy. Nie wysyłaj kodów zaproszeń ani całych list. Zobacz [jak zgłosić naruszenie](./SUPPORT.md#zgłaszanie-naruszeń).
 
 ### Czego NIE zbieramy
 
@@ -52,19 +57,19 @@ Dane przetwarzamy na podstawie **art. 6 ust. 1 lit. b RODO** — przetwarzanie j
 
 ## 4. Gdzie przechowujemy dane
 
-Dane konta i list przechowujemy w usłudze **Supabase** (baza danych i system kont) na serwerach zlokalizowanych **w Unii Europejskiej**. Transmisja danych między aplikacją a serwerem jest szyfrowana (TLS/HTTPS).
+Dane konta i list przechowujemy w usłudze **Supabase** (baza danych i system kont) na serwerach zlokalizowanych **w Unii Europejskiej**. Transmisja danych między aplikacją a serwerem jest szyfrowana (TLS/HTTPS). Aplikacja zapisuje też na urządzeniu dane sesji, lokalną kopię list i wpisów oraz zmiany oczekujące na synchronizację.
 
 ## 5. Odbiorcy danych
 
-Zalogowana osoba z ważnym zaproszeniem może przed dołączeniem zobaczyć nazwę listy i liczbę uczestników. Dostęp do wpisów uzyskuje po dołączeniu. Na liście uczestników aplikacja nie wyświetla imion, nazwisk ani adresów e-mail.
+Osoba zalogowana z ważnym zaproszeniem widzi przed dołączeniem nazwę i kolor listy. Serwer przekazuje aplikacji również liczbę uczestników i informację o tym, czy ta osoba już należy do listy. Skanowanie kodu nie powoduje dołączenia. Nowa osoba uzyskuje dostęp do wpisów po wybraniu „Dołącz do listy”. Panel „Dostęp do listy” pokazuje Twoją rolę i łączną liczbę osób, bez ich nazwisk i adresów e-mail.
 
-Właściciel i uczestnicy współdzielonej listy widzą jej treść i mogą ją zmieniać. Każde zaproszenie pozwala jednej osobie dołączyć do listy, dlatego przekaż je tylko wybranej osobie. Jeśli wysyłasz listę jako tekst, odbiorca otrzymuje niezależną kopię. Cofnięcie dostępu nie usuwa tej kopii.
+Właściciel i uczestnicy współdzielonej listy widzą jej treść i mogą ją zmieniać. Każde zaproszenie pozwala jednej osobie dołączyć do listy, dlatego przekaż je tylko wybranej osobie. Uczestnicy mogą też powielić listę na własnym koncie lub wysłać jej treść jako tekst poza aplikację. Cofnięcie dostępu lub usunięcie oryginału nie usuwa tych niezależnych kopii.
 
 W zakresie niezbędnym do działania aplikacji dane przetwarzają:
 
-- **Supabase** — hosting bazy danych i uwierzytelnianie (region UE),
+- **Supabase** — przechowuje dane i obsługuje logowanie (region UE). Przy sprawdzaniu aktualizacji aplikacja pyta o wersję dostępną dla danej platformy (iOS lub Android) i porównuje ją na urządzeniu z wersją zainstalowaną.
 - **Sentry** — raporty błędów aplikacji (bez celowego zbierania danych identyfikujących użytkownika),
-- **Google i Apple** — obsługują logowanie i sprawdzanie dostępności aktualizacji w odpowiednim sklepie. Przy sprawdzaniu wersji sklep otrzymuje identyfikator aplikacji i może otrzymać dane połączenia, takie jak adres IP.
+- **Google i Apple** obsługują logowanie zgodnie z Twoim wyborem. Po wybraniu aktualizacji otwiera się strona aplikacji w Google Play lub App Store. **Google (Gmail)** obsługuje też naszą skrzynkę kontaktową.
 - **Expo (EAS Update)** — umożliwia sprawdzanie i pobieranie aktualizacji aplikacji. W tym celu może przetwarzać informacje o wersji aplikacji, platformie i połączeniu sieciowym.
 
 ## 6. Okres przechowywania
@@ -73,13 +78,13 @@ Dane konta przechowujemy do jego usunięcia. Usunięcie konta obejmuje również
 
 Gdy usuwasz pojedynczą listę lub wpis, system oznacza je jako usunięte na potrzeby synchronizacji. Po upływie 30 dni od usunięcia najbliższy automatyczny cykl czyszczenia trwale usuwa te dane z bazy.
 
-Zaproszenie wygasa po 7 dniach, chyba że wcześniej zostanie wykorzystane lub unieważnione.
+Kod zaproszenia działa przez 7 dni, chyba że wcześniej zostanie wykorzystany lub unieważniony. Wygaśnięcie kodu nie usuwa automatycznie danych zaproszenia. Cofnięcie udostępniania usuwa zaproszenia i członkostwa dotyczące tej listy.
 
 ## 7. Usunięcie konta
 
 Konto możesz usunąć w każdej chwili:
 
-- **w aplikacji**: Ustawienia → ikona konta → „Usuń konto", lub
+- **w aplikacji**: Ustawienia → ikona konta (w stylu Retro „profil”) → „Usuń konto” → „Usuń”, lub
 - **mailowo**: szczegóły w instrukcji [Usuwanie konta](./DELETE_ACCOUNT.md).
 
 ## 8. Twoje prawa
@@ -104,7 +109,7 @@ Pytania dotyczące niniejszej polityki: **bbdevpl@gmail.com**
 
 # Privacy Policy — Prosta Lista
 
-**Last updated: 12 December 2026**
+**Last updated: 18 December 2026**
 
 This Privacy Policy describes how the **Prosta Lista** mobile application ("the app", "we") processes users' personal data.
 
@@ -128,10 +133,11 @@ You choose whether to provide the required sign-in information. Without it, you 
 | Email address                                          | Google or Apple sign-in           | account identification, account-related contact    |
 | Full name or display name (if available) | Google or Apple | managing your profile |
 | User identifier                                        | sign-in provider / account system | linking your data to your account                  |
-| List names, items, descriptions and checked states | You and other list members | displaying and syncing lists |
+| List names and colors, items, notes, completion status, list and item order | You and other list members | displaying and syncing lists |
 | Member and item author IDs, invitation details (token hash, expiry and use dates) | sharing system | managing access and indicating authorship |
 | Basic technical metadata (created/modified timestamps) | generated automatically           | synchronization and data ordering                  |
 | Diagnostic data (errors, warnings, stack traces, app version and technical details about the device and operating system) | automatically when technical issues occur, even if the app does not crash | troubleshooting and fixing errors (Sentry) |
+| Email address, message and any attachments | correspondence with you | providing support, reviewing abuse reports and handling account requests |
 
 **Note on Apple sign-in:** if you choose "Hide My Email" during sign-in, we receive an Apple relay address instead of your personal email address.
 
@@ -139,7 +145,11 @@ You choose whether to provide the required sign-in information. Without it, you 
 
 Camera access is optional. You can revoke it in your device settings and continue using all other features. When you choose to scan an invitation, the app requests camera access. It reads the QR code on your device. The app does not save or transmit photos or videos from the scanner. It sends the invitation code to the server to verify access.
 
-Your start screen, style and text size preferences are stored locally on your device.
+The device stores your language, theme, style, text size, haptics and start screen preferences, along with the “Keep screen awake” setting for each list. The app also stores when it checked for updates and which update prompt you dismissed and when.
+
+### Support and abuse reports
+
+When you email **bbdevpl@gmail.com**, we receive the information in your message and any attachments. Include only what we need to investigate. Do not send invitation codes or entire lists. See [how to report abuse](./SUPPORT.md#reporting-abuse).
 
 ### What We Do NOT Collect
 
@@ -156,19 +166,19 @@ We process data under **Art. 6(1)(b) GDPR** — processing is necessary to provi
 
 ## 4. Where Data Is Stored
 
-We store account and list data in **Supabase** (database and authentication) on servers located **in the European Union**. Data transmission between the app and the server is encrypted (TLS/HTTPS).
+We store account and list data in **Supabase** (database and authentication) on servers located **in the European Union**. Data transmission between the app and the server is encrypted (TLS/HTTPS). The app also stores session data, a local copy of lists and items, and changes waiting to sync on your device.
 
 ## 5. Data Recipients
 
-A signed-in user with a valid invitation can see the list name and member count before joining. They can access items once they join. The member list does not display names or email addresses.
+A signed-in person with a valid invitation sees the list name and color before joining. The server also returns the member count and whether the person has already joined. Scanning the code alone does not grant access to items. A new member must select “Join list”. The “List access” panel shows your role and the total number of people without displaying their names or email addresses.
 
-The owner and members of a shared list can see and edit its contents. Each invitation lets one person join, so send it only to the intended recipient. When you send a list as text, the recipient gets a separate copy. Revoking access does not delete that copy.
+The owner and members of a shared list can see and edit its contents. Each invitation lets one person join, so send it only to the intended recipient. Members can duplicate the list in their own accounts or share its contents as text outside the app. Revoking access or deleting the original does not remove these independent copies.
 
 To the extent necessary for the app to function, data is processed by:
 
-- **Supabase** — database hosting and authentication (EU region),
+- **Supabase** hosts the database and handles authentication (EU region). When checking for updates, the app requests the version available for its platform (iOS or Android) and compares it with the installed version on the device.
 - **Sentry** — application error reporting (no intentional collection of user-identifying data),
-- **Google and Apple** provide sign-in and app store update checks. During an update check, the store receives the app identifier and may receive connection details such as your IP address.
+- **Google and Apple** provide the sign-in option you choose. Selecting the update opens the app page on Google Play or the App Store. **Google (Gmail)** also hosts our support mailbox.
 - **Expo (EAS Update)** checks for and delivers app updates. It may process information about the app version, platform and network connection for this purpose.
 
 ## 6. Retention Period
@@ -177,13 +187,13 @@ We retain account data until you delete your account. When you delete your accou
 
 When you delete an individual list or item, the system marks it as deleted for synchronization. The first scheduled cleanup after 30 days permanently removes it from the database.
 
-Invitations expire after 7 days unless used or revoked earlier.
+An invitation code expires after 7 days unless used or revoked earlier. Expiration does not automatically delete the invitation record. Stopping sharing removes invitations and memberships for that list.
 
 ## 7. Account Deletion
 
 You can delete your account at any time:
 
-- **in the app**: Settings → account icon → "Delete account", or
+- **in the app**: Settings → account icon (“profile” in Retro style) → “Delete account” → “Delete”, or
 - **by email**: see the [Account deletion](./DELETE_ACCOUNT.md) instructions.
 
 ## 8. Your Rights

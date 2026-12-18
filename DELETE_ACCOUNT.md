@@ -2,7 +2,7 @@
 
 Aplikacja: **Prosta Lista** · Deweloper: **Tomasz Bilka (bbdev.pl)**
 
-**Ostatnia aktualizacja: 12 grudnia 2026**
+**Ostatnia aktualizacja: 18 grudnia 2026**
 
 ---
 
@@ -10,8 +10,8 @@ Aplikacja: **Prosta Lista** · Deweloper: **Tomasz Bilka (bbdev.pl)**
 
 1. Otwórz aplikację **Prosta Lista**.
 2. Przejdź do zakładki **Ustawienia**.
-3. Dotknij **ikony konta** w prawym górnym rogu.
-4. Wybierz **„Usuń konto"** i potwierdź.
+3. W prawym górnym rogu stuknij **ikonę konta** (w stylu Retro przycisk **profil**).
+4. Wybierz **Usuń konto**, a następnie **Usuń**.
 
 **Tej operacji nie można cofnąć.** Jeśli pojawi się błąd, skontaktuj się z nami pod adresem podanym poniżej.
 
@@ -33,7 +33,9 @@ Usuwamy Twoje konto w aplikacji Prosta Lista. Twoje konto Google lub Apple pozos
 
 Usunięcie konta obejmuje również listy, których jesteś właścicielem, wraz ze wszystkimi elementami. Pozostali uczestnicy tracą do nich dostęp. Usuwamy też Twoje członkostwo w cudzych listach. Dodane przez Ciebie wpisy na tych listach mogą pozostać widoczne dla ich uczestników.
 
-Jeśli chcesz tylko przestać korzystać z cudzej listy, wybierz opcję opuszczenia listy. Zachowasz konto i pozostałe listy.
+Usunięcie konta nie usuwa niezależnych kopii list utworzonych przez inne osoby ani tekstu wysłanego poza aplikację.
+
+Jeśli chcesz tylko opuścić cudzą listę, otwórz ją, stuknij **…**, wybierz **Opuść listę** i potwierdź. Zachowasz konto i pozostałe listy.
 
 ---
 
@@ -45,7 +47,7 @@ Więcej informacji: [Polityka Prywatności](./PrivacyPolicy.md)
 
 App: **Prosta Lista** · Developer: **Tomasz Bilka (bbdev.pl)**
 
-**Last updated: 12 December 2026**
+**Last updated: 18 December 2026**
 
 ---
 
@@ -53,8 +55,8 @@ App: **Prosta Lista** · Developer: **Tomasz Bilka (bbdev.pl)**
 
 1. Open the **Prosta Lista** app.
 2. Go to the **Settings** tab.
-3. Tap the **account icon** in the top-right corner.
-4. Select **"Delete account"** and confirm.
+3. Tap the **account icon** at the top right (**profile** in Retro style).
+4. Select **Delete account**, then **Delete**.
 
 **This action is irreversible.** If you see an error, contact us at the address below.
 
@@ -76,7 +78,9 @@ We delete your Prosta Lista account. Your Google or Apple account stays active.
 
 When you delete your account, we delete the lists you own and all their items. Other members lose access to those lists. We also remove your membership from lists owned by others. Items you added to those lists may remain visible to their members.
 
-If you only want to stop using someone else’s list, choose the option to leave that list. You will keep your account and other lists.
+Deleting your account does not remove independent copies made by other people or text shared outside the app.
+
+To leave someone else’s list, open it, tap **…**, choose **Leave list** and confirm. You will keep your account and other lists.
 
 ---
 

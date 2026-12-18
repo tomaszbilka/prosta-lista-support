@@ -9,30 +9,44 @@
 ## Pierwsze kroki
 
 1. Uruchom aplikację.
-2. Zaloguj się przez **Apple** lub **Google** — konto jest wymagane, aby Twoje listy były bezpiecznie zapisane i dostępne po zmianie urządzenia.
+2. Zaloguj się przez **Google** lub, na obsługiwanym urządzeniu z iOS, przez **Apple**. Konto jest wymagane do korzystania z aplikacji.
 3. Domyślnie otworzy się widok **Listy**. W ustawieniach możesz wybrać konkretną listę jako ekran startowy.
 
 ## Listy
 
-- **Nowa lista**: dotknij przycisku **+** w prawym górnym rogu, nadaj nazwę i wybierz kolor.
+- **Nowa lista** — na ekranie **Listy** otwórz menu **…** w prawym górnym rogu i wybierz **Utwórz listę**. Podaj nazwę, wybierz kolor i stuknij **Utwórz listę**. Jeśli nie masz jeszcze list, możesz też użyć przycisku **Utwórz pierwszą listę**.
 - **Otwarcie listy**: dotknij jej nazwy.
-- **Kolorowe oznaczenia** pomagają szybko odróżnić listy (np. Zakupy, Cele, Wycieczki).
+- **Oznaczenia** — kolor pomaga rozpoznać listę, a ikona dwóch osób oznacza współdzielenie. Liczba pokazuje, ile wpisów pozostało do wykonania. Pusta lista ma licznik 0, a po wykonaniu wszystkich zadań zobaczysz ✓.
+- **Kolejność list** — przytrzymaj listę i przeciągnij ją w nowe miejsce. Każdy uczestnik ustawia własną kolejność list.
 
 ## Elementy listy
 
 - **Dodawanie** — dotknij **+** u góry lub wolnego miejsca pod wpisami. Wpisz nazwę, opcjonalnie dodaj opis i zatwierdź.
-- **Odhaczanie** — dotknij pola wyboru, aby przenieść element na dół. Dotknij ponownie, żeby wrócił do aktywnych.
-- **Edycja i usuwanie** — przesuń aktywny wpis w lewo, aby go edytować, lub w prawo, aby go usunąć. Przez kilka sekund możesz cofnąć usunięcie wpisów. Usunięcia całej listy nie można tak cofnąć.
-- **Kolejność** — przytrzymaj aktywny wpis i przeciągnij go. Tak samo zmienisz kolejność list.
+- **Powtarzające się nazwy** — możesz otworzyć istniejący wpis do edycji, przywrócić wykonany wpis z jego opisem lub dodać kolejny wpis o tej samej nazwie.
+- **Odhaczanie** — stuknij wiersz, żeby przenieść wpis do wykonanych. Stuknij ponownie, żeby go przywrócić. Od 4 wykonanych wpisów pojawia się sekcja **Wykonane**. Stuknij nagłówek, aby ją rozwinąć lub zwinąć. Aby przywrócić całą grupę, wybierz **Przywróć wszystkie** i potwierdź.
+- **Edycja i usuwanie** — przesuń aktywny wpis w lewo, żeby go edytować, lub w prawo, żeby go usunąć. Po usunięciu masz 5 sekund na wybranie **Cofnij**. Kilka wpisów usuniętych szybko po sobie przywrócisz razem.
+- **Kolejność wpisów** — przytrzymaj aktywny wpis i przeciągnij go. Na współdzielonej liście zmianę zobaczą wszyscy.
+
+## Menu listy
+
+Otwórz listę i stuknij **…** w prawym górnym rogu.
+
+- **Powiel listę** tworzy prywatną kopię z opisami, kolorem i kolejnością wpisów. Możesz zmienić nazwę kopii. Domyślnie wszystkie wpisy są aktywne. Aby zachować zaznaczenia, włącz **Zachowaj oznaczenia wykonania**.
+- **Nie wygaszaj ekranu** utrzymuje ekran włączony podczas przeglądania tej listy. Wybór jest zapisywany osobno dla każdej listy na tym urządzeniu.
+- Tylko właściciel może zmienić nazwę lub kolor przez **Edytuj listę** albo wybrać **Usuń listę**. Po potwierdzeniu lista znika u wszystkich uczestników. Tej operacji nie można cofnąć.
 
 ## Udostępnianie listy
 
-W menu listy wybierz **Udostępnij**. Opcja **Jako tekst** wysyła kopię bez późniejszych zmian. Aby wspólnie dodawać, edytować i odhaczać wpisy, wybierz **Współdziel**.
+W menu **…** wybierz **Udostępnij**, a następnie **Jako tekst**, żeby wysłać niezależną kopię. Aby zaprosić kogoś do wspólnej pracy, jako właściciel wybierz **Udostępnij** → **Współdziel**.
 
 1. Jako właściciel wybierz **Utwórz kod QR**. Pokaż kod tylko osobie, którą zapraszasz. Możesz udostępnić listę maksymalnie 9 osobom.
 2. Jeśli masz zaproszenie, otwórz menu na ekranie list, wybierz **Zeskanuj kod zaproszenia**, zezwól na dostęp do aparatu i zeskanuj kod. Wybierz **Dołącz do listy**.
 
-Właściciel może usuwać uczestników i unieważniać zaproszenia. Opcja **Cofnij udostępnianie** odbiera dostęp wszystkim uczestnikom i unieważnia zaproszenia. Uczestnik może sam opuścić listę.
+Wszyscy uczestnicy mogą dodawać, edytować, odhaczać i usuwać wpisy. W menu **…** współdzielonej listy znajdziesz następujące opcje zależnie od swojej roli.
+
+- **Dostęp do listy** pokazuje Twoją rolę i liczbę osób z dostępem, wliczając właściciela. Właściciel może tu utworzyć kolejny kod QR.
+- **Cofnij udostępnianie** pozwala właścicielowi odebrać dostęp wszystkim zaproszonym osobom i unieważnić wszystkie zaproszenia. Aby ponownie udostępnić listę wybranym osobom, utwórz dla każdej nowy kod.
+- **Opuść listę** pozwala zaproszonej osobie zakończyć udział. Pozostali nadal widzą listę i dodane wcześniej wpisy.
 
 ## Zgłaszanie naruszeń
 
@@ -44,16 +58,16 @@ W zakładce **Ustawienia** znajdziesz następujące opcje.
 
 - **Język**: System / Polski / English,
 - **Motyw**: System / Jasny / Ciemny,
-- **Wibracje (haptyka)** — wyłączone lub włączone,
+- **Haptyka** — wyłączone lub włączone,
 - **Styl** — Retro lub Nowoczesny,
 - **Ekran startowy** — widok wszystkich list lub wybrana lista,
 - **Rozmiar tekstu** — wybierz **Duży**, aby powiększyć tekst.
 
-Styl, ekran startowy i rozmiar tekstu ustawiasz osobno na każdym urządzeniu.
+Ustawienia zapisują się na tym urządzeniu. Ekran startowy możesz wybrać, gdy masz już listę. Przycisk **info** u góry po lewej otwiera instrukcję.
 
 ## Konto
 
-Dotknij **ikony konta** w prawym górnym rogu Ustawień:
+W prawym górnym rogu Ustawień stuknij **ikonę konta** lub **profil** w stylu Retro.
 
 - **Wyloguj** — kończy sesję na tym urządzeniu; Twoje listy pozostają zapisane na koncie.
 - **Usuń konto** — usuwa konto i Twoje własne listy. Wpisy na cudzych listach mogą pozostać. [Szczegóły usuwania konta](./DELETE_ACCOUNT.md).
@@ -112,30 +126,44 @@ Napisz, jakiego urządzenia i wersji systemu używasz, opisz problem i jeśli mo
 ## Getting Started
 
 1. Launch the app.
-2. Sign in with **Apple** or **Google** — an account is required so your lists are safely stored and available when you switch devices.
+2. Sign in with **Google** or, on supported iOS devices, **Apple**. An account is required to use the app.
 3. The **Lists** view opens by default. You can set a specific list as your start screen in Settings.
 
 ## Lists
 
-- **New list**: tap the **+** button in the top-right corner, name it and pick a color.
+- **New list** — on the **Lists** screen, open **…** at the top right and choose **Create list**. Enter a name, pick a color and tap **Create list**. If you have no lists yet, you can also tap **Create your first list**.
 - **Open a list**: tap its name.
-- **Color markers** help tell lists apart at a glance (e.g. Groceries, Goals, Trips).
+- **List indicators** — colors help identify lists. A two-person icon marks a shared list. The number shows how many items are left. An empty list shows 0 and a completed list shows ✓.
+- **List order** — touch and hold a list and drag it to a new position. Each person can arrange their lists independently.
 
 ## List Items
 
 - **Add** — tap **+** at the top or the empty space below the items. Enter a name, add an optional description and confirm.
-- **Check off** — tap the checkbox to move an item to the bottom. Tap again to return it to the active items.
-- **Edit or delete** — swipe left on an active item to edit it or right to delete it. You have a few seconds to undo item deletions. This does not apply to deleting an entire list.
-- **Reorder** — press and hold an active item, then drag it. You can also reorder lists this way.
+- **Duplicate names** — you can open an existing item for editing, restore a completed item with its note or add another item with the same name.
+- **Check off** — tap a row to mark it complete. Tap it again to restore it. With 4 or more completed items, tap the **Completed** heading to expand or collapse the group. To restore the whole group, choose **Restore all** and confirm.
+- **Edit or delete** — swipe an active item left to edit or right to delete. Tap **Undo** within 5 seconds to restore it. Items deleted in quick succession are restored together.
+- **Item order** — touch and hold an active item, then drag it. Everyone on a shared list sees the new item order.
+
+## List Menu
+
+Open a list and tap **…** at the top right.
+
+- **Duplicate list** creates a private copy with the same notes, color and item order. You can rename the copy. All items start unchecked unless you select **Keep completion status**.
+- **Keep screen awake** keeps the display on while viewing this list. The app remembers this choice separately for each list on this device.
+- Only the owner can choose **Edit list** to change the name or color, or **Delete list** to remove the list for everyone. Deletion cannot be undone once confirmed.
 
 ## Sharing a List
 
-Choose **Share** in the list menu. **As text** sends a copy without future updates. Choose **Share access** to add, edit and check off items together.
+Open **…** and choose **Share** → **As text** to send a separate copy. To invite someone to collaborate on a list you own, choose **Share** → **Share access**.
 
 1. As the owner, select **Create invite QR**. Show the code only to the intended recipient. You can share a list with up to 9 people.
 2. If you have an invitation, open the lists menu, choose **Scan invite QR code**, allow camera access and scan the code. Tap **Join list**.
 
-The owner can remove members and revoke invitations. **Stop sharing** removes all members and revokes all invitations. Members can leave at any time.
+Everyone on the list can add, edit, check off and delete items. The **…** menu on a shared list offers these options depending on your role.
+
+- **List access** shows your role and the number of people with access, including the owner. The owner can create another QR code here.
+- **Stop sharing** lets the owner remove all other members and revoke all invitations. To invite selected people back, create a new code for each person.
+- **Leave list** lets an invited person leave. The list and existing items remain available to the others.
 
 ## Reporting abuse
 
@@ -152,11 +180,11 @@ In the **Settings** tab you can change:
 - **Start screen** — all lists or a specific list,
 - **Text size** — choose **Large** to enlarge the text.
 
-Style, start screen and text size are set separately on each device.
+These settings are saved on this device. You can choose a start screen once you have a list. Tap **info** at the top left to open the guide.
 
 ## Account
 
-Tap the **account icon** in the top-right corner of Settings:
+In Settings, tap the **account icon** at the top right or **profile** in Retro style.
 
 - **Sign out** — ends the session on this device; your lists remain saved on your account.
 - **Delete account** — removes your account and the lists you own. Items on other people’s lists may remain. [Account deletion details](./DELETE_ACCOUNT.md).
