@@ -2,11 +2,13 @@
 
 Aplikacja: **Prosta Lista** · Deweloper: **Tomasz Bilka (bbdev.pl)**
 
-**Ostatnia aktualizacja: 18 grudnia 2026**
+**Ostatnia aktualizacja: 21 grudnia 2026**
 
 ---
 
 ## Usuń konto w aplikacji (zalecane)
+
+Połącz się z internetem i poczekaj na synchronizację zmian. Jeśli aplikacja zgłasza lokalne kopie niezapisanych zmian, skopiuj potrzebne treści poza aplikację, a następnie wybierz **Usuń lokalne kopie**. Dopóki są niewysłane zmiany list lub lokalne kopie, aplikacja blokuje usunięcie konta.
 
 1. Otwórz aplikację **Prosta Lista**.
 2. Przejdź do zakładki **Ustawienia**.
@@ -47,11 +49,13 @@ Więcej informacji: [Polityka Prywatności](./PrivacyPolicy.md)
 
 App: **Prosta Lista** · Developer: **Tomasz Bilka (bbdev.pl)**
 
-**Last updated: 18 December 2026**
+**Last updated: 21 December 2026**
 
 ---
 
 ## Delete Your Account in the App (Recommended)
+
+Connect to the internet and wait for changes to sync. If the app reports local copies of unsaved changes, copy anything you want to keep outside the app, then choose **Delete local copies**. The app blocks account deletion while list changes are pending or local recovery copies remain.
 
 1. Open the **Prosta Lista** app.
 2. Go to the **Settings** tab.

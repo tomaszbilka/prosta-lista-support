@@ -65,11 +65,21 @@ W zakładce **Ustawienia** znajdziesz następujące opcje.
 
 Ustawienia zapisują się na tym urządzeniu. Ekran startowy możesz wybrać, gdy masz już listę. Przycisk **info** u góry po lewej otwiera instrukcję.
 
+## Praca bez internetu
+
+Po zalogowaniu możesz przeglądać listy dostępne na tym urządzeniu i edytować ich wpisy bez internetu. Pasek u góry informuje, czy zmiany czekają na wysłanie. Po odzyskaniu połączenia aplikacja automatycznie wznowi synchronizację. Jeśli widzisz komunikat o błędzie odświeżania, stuknij go, aby spróbować ponownie.
+
+**Nie zapisano zmian na serwerze** oznacza, że Twoja wersja jest tylko na tym urządzeniu. Może się tak zdarzyć, gdy ktoś zmieni lub usunie wpis na innym urządzeniu.
+
+1. Porównaj wersje **Na serwerze** i **Na tym urządzeniu**. Jeśli wpis usunięto, zobaczysz informację o jego braku.
+2. Użyj ikony kopiowania przy nazwie lub opisie. Wklej skopiowany tekst i zapisz wpis ponownie. Jeśli chcesz wrócić do tego później, wybierz **Zachowaj kopie**.
+3. **Usuń lokalne kopie** trwale usuwa kopie z urządzenia. Wybierz tę opcję dopiero po odzyskaniu potrzebnych danych. Listy na serwerze pozostaną bez zmian.
+
 ## Konto
 
 W prawym górnym rogu Ustawień stuknij **ikonę konta** lub **profil** w stylu Retro.
 
-- **Wyloguj** — kończy sesję na tym urządzeniu; Twoje listy pozostają zapisane na koncie.
+- **Wyloguj** — kończy sesję na tym urządzeniu. Poczekaj na synchronizację list i danych profilu. Jeśli jesteś offline, potwierdzenie opcji **Usuń zmiany i wyloguj** bezpowrotnie usunie niewysłane zmiany i lokalne kopie. Dane na serwerze pozostaną bez zmian.
 - **Usuń konto** — usuwa konto i Twoje własne listy. Wpisy na cudzych listach mogą pozostać. [Szczegóły usuwania konta](./DELETE_ACCOUNT.md).
 
 ---
@@ -77,6 +87,8 @@ W prawym górnym rogu Ustawień stuknij **ikonę konta** lub **profil** w stylu 
 ## Rozwiązywanie problemów
 
 **Nie mogę zeskanować kodu lub dołączyć do listy**
+
+Do sprawdzenia zaproszenia potrzebujesz internetu. Jeśli kod został zeskanowany offline, pozostań na ekranie zaproszenia. Aplikacja sprawdzi go automatycznie po odzyskaniu połączenia.
 
 Sprawdź w ustawieniach telefonu, czy aplikacja ma dostęp do aparatu. Kod jest jednorazowy i wygasa po 7 dniach. Jeśli został użyty, wygasł lub został unieważniony, poproś właściciela o nowy. Sprawdź też, czy lista ma wolne miejsce.
 
@@ -111,7 +123,7 @@ Napisz, jakiego urządzenia i wersji systemu używasz, opisz problem i jeśli mo
 
 ---
 
-*Ostatnia aktualizacja: 18 grudnia 2026*
+*Ostatnia aktualizacja: 21 grudnia 2026*
 
 ---
 
@@ -182,11 +194,21 @@ In the **Settings** tab you can change:
 
 These settings are saved on this device. You can choose a start screen once you have a list. Tap **info** at the top left to open the guide.
 
+## Working offline
+
+Once signed in, you can view lists available on this device and edit their items offline. The banner shows whether changes are waiting to sync. Sync resumes automatically when you reconnect. If the banner says the app couldn’t refresh your data, tap it to try again.
+
+**Changes not saved to the server** means your version is only on this device. This can happen when someone edits or deletes the item on another device.
+
+1. Compare **On the server** with **On this device**. If the item was deleted, you’ll see a message instead of the server version.
+2. Tap the copy icon beside the name or description. Paste the text and save the item again. Choose **Keep copies** to come back later.
+3. **Delete local copies** permanently removes the copies from this device. Use it only after recovering what you need. Lists on the server stay unchanged.
+
 ## Account
 
 In Settings, tap the **account icon** at the top right or **profile** in Retro style.
 
-- **Sign out** — ends the session on this device; your lists remain saved on your account.
+- **Sign out** — ends the session on this device. Wait for lists and profile details to sync. When offline, confirming **Discard and sign out** permanently removes unsent changes and local copies. Data on the server stays unchanged.
 - **Delete account** — removes your account and the lists you own. Items on other people’s lists may remain. [Account deletion details](./DELETE_ACCOUNT.md).
 
 ---
@@ -194,6 +216,8 @@ In Settings, tap the **account icon** at the top right or **profile** in Retro s
 ## Troubleshooting
 
 **I can’t scan the code or join a list**
+
+Checking an invite requires internet access. If you scanned the code offline, stay on the invitation screen. The app will check it automatically when you reconnect.
 
 Check camera access in your phone settings. Each code works once and expires after 7 days. If it was used, expired or revoked, ask the owner for a new one. Check whether the list is full.
 
@@ -228,4 +252,4 @@ Include your device model and OS version, a description of the issue, and a scre
 
 ---
 
-*Last updated: 18 December 2026*
+*Last updated: 21 December 2026*

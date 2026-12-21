@@ -1,6 +1,6 @@
 # Polityka Prywatności — Prosta Lista
 
-**Ostatnia aktualizacja: 18 grudnia 2026**
+**Ostatnia aktualizacja: 21 grudnia 2026**
 
 Niniejsza Polityka Prywatności opisuje, w jaki sposób aplikacja mobilna **Prosta Lista** („aplikacja", „my") przetwarza dane osobowe użytkowników.
 
@@ -27,7 +27,7 @@ Do korzystania z aplikacji potrzebujesz konta. Podanie danych wymaganych do logo
 | Nazwy i kolory list, wpisy, opisy, stan wykonania oraz kolejność list i wpisów | Ty i osoby współdzielące listę | wyświetlanie i synchronizacja list |
 | Identyfikatory uczestników i autorów wpisów, dane zaproszeń (skrót tokenu, daty ważności i użycia) | system współdzielenia | zarządzanie dostępem i oznaczanie autorstwa |
 | Podstawowe znaczniki techniczne (daty utworzenia/modyfikacji) | generowane automatycznie         | synchronizacja i porządkowanie danych                             |
-| Dane diagnostyczne (błędy, ostrzeżenia, ślady stosu, wersja aplikacji oraz informacje techniczne o urządzeniu i systemie) | automatycznie przy problemach technicznych, także bez awarii | diagnozowanie i usuwanie błędów (Sentry) |
+| Dane diagnostyczne (błędy, ostrzeżenia, ślady stosu, stan połączenia i synchronizacji, wersja aplikacji oraz informacje techniczne o urządzeniu i systemie) | automatycznie przy problemach technicznych, także bez awarii | diagnozowanie i usuwanie błędów (Sentry) |
 | Adres e-mail, treść wiadomości i ewentualne załączniki | korespondencja z Tobą | pomoc techniczna, obsługa zgłoszeń naruszeń i wniosków dotyczących konta |
 
 **Uwaga dotycząca logowania Apple:** jeśli przy logowaniu wybierzesz opcję „Ukryj mój adres e-mail", zamiast Twojego adresu e-mail otrzymamy adres przekierowujący wygenerowany przez Apple.
@@ -58,6 +58,8 @@ Dane przetwarzamy na podstawie **art. 6 ust. 1 lit. b RODO** — przetwarzanie j
 ## 4. Gdzie przechowujemy dane
 
 Dane konta i list przechowujemy w usłudze **Supabase** (baza danych i system kont) na serwerach zlokalizowanych **w Unii Europejskiej**. Transmisja danych między aplikacją a serwerem jest szyfrowana (TLS/HTTPS). Aplikacja zapisuje też na urządzeniu dane sesji, lokalną kopię list i wpisów oraz zmiany oczekujące na synchronizację.
+
+Na urządzeniu mogą też pozostać dane profilu oczekujące na zapis oraz lokalne kopie zmian, których serwer nie przyjął, wraz z ostatnią znaną wersją wpisu z serwera, jeśli jest dostępna. Możesz przejrzeć i usunąć te kopie w aplikacji. Gdy wybierzesz kopiowanie nazwy lub opisu, wybrany tekst trafi do schowka systemowego.
 
 ## 5. Odbiorcy danych
 
@@ -109,7 +111,7 @@ Pytania dotyczące niniejszej polityki: **bbdevpl@gmail.com**
 
 # Privacy Policy — Prosta Lista
 
-**Last updated: 18 December 2026**
+**Last updated: 21 December 2026**
 
 This Privacy Policy describes how the **Prosta Lista** mobile application ("the app", "we") processes users' personal data.
 
@@ -136,7 +138,7 @@ You choose whether to provide the required sign-in information. Without it, you 
 | List names and colors, items, notes, completion status, list and item order | You and other list members | displaying and syncing lists |
 | Member and item author IDs, invitation details (token hash, expiry and use dates) | sharing system | managing access and indicating authorship |
 | Basic technical metadata (created/modified timestamps) | generated automatically           | synchronization and data ordering                  |
-| Diagnostic data (errors, warnings, stack traces, app version and technical details about the device and operating system) | automatically when technical issues occur, even if the app does not crash | troubleshooting and fixing errors (Sentry) |
+| Diagnostic data (errors, warnings, stack traces, connection and sync status, app version and technical details about the device and operating system) | automatically when technical issues occur, even if the app does not crash | troubleshooting and fixing errors (Sentry) |
 | Email address, message and any attachments | correspondence with you | providing support, reviewing abuse reports and handling account requests |
 
 **Note on Apple sign-in:** if you choose "Hide My Email" during sign-in, we receive an Apple relay address instead of your personal email address.
@@ -167,6 +169,8 @@ We process data under **Art. 6(1)(b) GDPR** — processing is necessary to provi
 ## 4. Where Data Is Stored
 
 We store account and list data in **Supabase** (database and authentication) on servers located **in the European Union**. Data transmission between the app and the server is encrypted (TLS/HTTPS). The app also stores session data, a local copy of lists and items, and changes waiting to sync on your device.
+
+Your device may also store profile details pending upload and local copies of changes the server did not accept, along with the last known server version of the item when available. You can review and delete these copies in the app. If you choose to copy a name or description, the selected text goes to the system clipboard.
 
 ## 5. Data Recipients
 
